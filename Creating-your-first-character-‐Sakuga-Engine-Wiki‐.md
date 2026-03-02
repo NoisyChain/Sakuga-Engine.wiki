@@ -1,1 +1,12 @@
 if you want to create your first game with Sakuga Engine and don't know what to do next, this is the perfect place to start!
+* [Project setup]()
+* [SakugaActors]()
+* [Components]()
+* [DataContainer]()
+* [FighterProfile]()
+* [States, Stances and Moves]()
+* [Hitboxes]()
+* [Timers]()
+* [Extra Variables]()
+* Color Palettes (coming soon)
+* Intros and Outros (coming soon)
