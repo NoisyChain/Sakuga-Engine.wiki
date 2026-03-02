@@ -10,6 +10,9 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * Color Palettes (coming soon)
 * Intros and Outros (coming soon)
 # Project setup
+After you successfully donloaded or copied the repository, it's time to open it as any other Godot project.
+[insert engine screnshot here]
+
 # SakugaActors
 # Components
 # DataContainer and FighterProfile
