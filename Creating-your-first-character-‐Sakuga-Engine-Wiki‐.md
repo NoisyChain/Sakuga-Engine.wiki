@@ -14,7 +14,28 @@ After you successfully donloaded or copied the repository, it's time to open it 
 
 [insert engine screnshot here]
 
+To start your character, you have 2 options. You can:
+* Create everything from scratch
+* ...or clone one of the template characters and use it as a base for your character.
+
+The template characters are located in the Fighters folder, but for this guide, we're gonna start with a blank character.
+
+**(!NOTE):** It's good for organization to create a separate folder for everything in your project, including fighters and their related assets.
+
 # SakugaActors
+Every controlable node in Sakuga Engine inherits from the SakugaActor node. The current supported SakugaActors are:
+* SakugaFighter: the character you control to fight
+* SakugaSpawnable: generic class for every actor your fighter can spawn, like projectiles and similar elements
+
+To create a SakugaFighter, first you need to create a new Scene.
+
+[create a scene screenshot]
+
+In this empty scene you create a new SakugaFighter node
+
+[create a SakugaFighter node screenshot]
+
+
 # Components
 # DataContainer and FighterProfile
 # States, Stances and Moves
