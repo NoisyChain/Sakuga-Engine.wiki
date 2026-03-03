@@ -6,7 +6,6 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * [States, Stances and Moves](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#states-stances-and-moves)
 * [Graphics and Animations](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#graphics-and-animations)
 * [Hitboxes](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#hitboxes)
-* [Timers](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#timers)
 * [Extra Variables](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#extra-variables)
 * Color Palettes (coming soon)
 * Intros and Outros (coming soon)
@@ -77,7 +76,20 @@ A *FighterState* is what defines the Actor's behavior directly. Your Fighter wil
 
 [FighterState screenshot]
 
+A FighterState contains a bunch of parameters, we can divide them into two categories: **Properties** and **Events**.
 
+Properties are the state's base values:
+* **StateName:** the state's name. Only for debugging purposes
+* **BaseStance:** an extra parameter to define if the character is neutral, crouching or airborne
+* **Type:** the state's type. States can be of type Null, Movement, Combat, Blocking, Hit Reaction or Locked. Definging the correct state type is important for the state to choose the correct behavior in the components.
+* **Duration:** the state's length
+* **Loop/LoopFrames:** states can loop through the range defined in LoopFrames. If Loop is turned off the state will stop at the last frame
+* **TurnState:** if this value is set to anything bigger than -1, the state index referenced by this value will play at a side change
+* **HitStinFrameLimit:** if this value is set to anything bigger than -1, the state will freeze during a hitstun, allowing for a variable hitstun state length. This is done like this to acomodate hitstun decay.
+* **AIFlags:** flags used by the AIBrain component to decide which action to use based on the opponent state's flags.
+
+Events are the state commands for the Actor:
+* 
 
 ### FighterStance
 
@@ -85,5 +97,4 @@ A *FighterState* is what defines the Actor's behavior directly. Your Fighter wil
 
 # Graphics and Animations
 # Hitboxes
-# Timers
 # Extra Variables
