@@ -89,7 +89,14 @@ Properties are the state's base values:
 * **AIFlags:** flags used by the AIBrain component to decide which action to use based on the opponent state's flags.
 
 Events are the state commands for the Actor:
-* 
+* **StateProperties:** 
+* **StatePhysics:** 
+* **HitboxStates:** 
+* **AnimationEvents:** 
+* **StateProperties:** 
+* **ThrowPivot:** 
+* **StateTransitions:** 
+* **AnimationSettings:** 
 
 ### FighterStance
 
