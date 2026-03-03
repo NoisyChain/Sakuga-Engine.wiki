@@ -77,6 +77,8 @@ A *FighterState* is what defines the Actor's behavior directly. Your Fighter wil
 
 [FighterState screenshot]
 
+
+
 ### FighterStance
 
 ### MoveSettings
