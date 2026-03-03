@@ -55,7 +55,34 @@ For components we have:
 To create the components you can simply search for them in the Create new node window. Create all the nodes listed above to have a functional character.
 
 # DataContainer and FighterProfile
+SakugaActors are not made of only nodes, everything that defines data is a Resource. The central Resource for your Actor is a **DataContainer**.
+
+[DataContainer screenshot]
+
+In the DataContainer you define everything your Actor can reference (like States, Stances and Hitboxes), and define parameters like health and super gauge.
+
+Another important Resource for your SakugaFighter is a **FighterProfile**. This is only important for Fighters since it defines surface-level infor about your character like name and visual assets for menus and HUD.
+
+[FighterProfile screenshot]
+
+To create a DataContainer and a FighterProfile for your Fighter, just create new resources.
+
+[Create a DataContainer and a FighterProfile screenshot]
+
 # States, Stances and Moves
+We can say these are the 3 most important resource types for a SakugaActor.
+
+## FighterState
+A *FighterState* is what defines the Actor's behavior directly. Your Fighter will have a lot of them, no matter how simple your game will be.
+
+## FighterStance
+
+## MoveSettings
+
+[FighterState screenshot]
+
+
+
 # Hitboxes
 # Timers
 # Extra Variables
