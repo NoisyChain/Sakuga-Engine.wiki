@@ -4,6 +4,7 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * [Components](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#components)
 * [DataContainer and FighterProfile](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#datacontainer-and-fighterprofile)
 * [States, Stances and Moves](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#states-stances-and-moves)
+* [Graphics and Animations]()
 * [Hitboxes](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#hitboxes)
 * [Timers](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#timers)
 * [Extra Variables](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#extra-variables)
@@ -24,8 +25,8 @@ The template characters are located in the Fighters folder, but for this guide, 
 
 # SakugaActors
 Every controlable node in Sakuga Engine inherits from the SakugaActor node. The current supported SakugaActors are:
-* SakugaFighter: the character you control to fight
-* SakugaSpawnable: generic class for every actor your fighter can spawn, like projectiles and similar elements
+* **SakugaFighter:** the character you control to fight
+* **SakugaSpawnable:** generic class for every actor your fighter can spawn, like projectiles and similar elements
 
 To create a SakugaFighter, first you need to create a new Scene.
 
@@ -35,8 +36,24 @@ In this empty scene you create a new SakugaFighter node
 
 [create a SakugaFighter node screenshot]
 
+Now we can start adding components to this empty Fighter.
 
 # Components
+Components are fundamental pieces for the SakugaActor. The main SakugaActor uses the components to control important behaviors.
+
+For components we have:
+* **PhysicsBody:** the physics component, used for movement, collisions and hitboxes/hit detection
+* **InputManager:** used to store into and read the input buffer
+* **FighterVariables:** tracks the base parameters like health, super gauge and damage scaling, with the possibility to add ExtraVariables to it for custim behavior conditions
+* **FighterStateMachine:** the main state manager, used to read stances to control moves and transitions to other states
+* **FrameAnimator:** works with the StateMachine to read states and animations
+* **CombatTracker:** used to track match parameters like damage, combos and frame advantage
+* **SoundQueue:** a special sound manager to make sound playing rolback-safe. Use this if you want your fighter to play sounds
+* **AIBrain (only for SakugaFighter):** the CPU behavior tree manager, used for CPU matches
+* **FrameTimer:** a special timer class that counts with frames instead of seconds. You need to define a bunch of these FrameTimes for your character
+
+To create the components you can simply search for them in the Create new node window. Create all the nodes listed above to have a functional character.
+
 # DataContainer and FighterProfile
 # States, Stances and Moves
 # Hitboxes
