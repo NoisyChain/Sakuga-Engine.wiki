@@ -70,17 +70,16 @@ To create a DataContainer and a FighterProfile for your Fighter, just create new
 [Create a DataContainer and a FighterProfile screenshot]
 
 # States, Stances and Moves
-We can say these are the 3 most important resource types for a SakugaActor.
+We can say these are the 3 most important resource types for a SakugaActor. If you were wondering why the components have little to no parameters at all, it's because all the meat of a SakugaActor is stored in these 3 resources.
 
-## FighterState
+### FighterState
 A *FighterState* is what defines the Actor's behavior directly. Your Fighter will have a lot of them, no matter how simple your game will be.
-
-## FighterStance
-
-## MoveSettings
 
 [FighterState screenshot]
 
+### FighterStance
+
+### MoveSettings
 
 
 # Hitboxes
