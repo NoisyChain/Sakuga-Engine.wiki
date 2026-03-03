@@ -76,6 +76,8 @@ A *FighterState* is what defines the Actor's behavior directly. Your Fighter wil
 
 [FighterState screenshot]
 
+To create a new FighterState, you can either copy an existent FighterState or create a new FighterState Resource.
+
 A FighterState contains a bunch of parameters, we can divide them into two categories: **Properties** and **Events**.
 
 Properties are the state's base values:
@@ -89,16 +91,22 @@ Properties are the state's base values:
 * **AIFlags:** flags used by the AIBrain component to decide which action to use based on the opponent state's flags.
 
 Events are the state commands for the Actor:
-* **StateProperties:** 
-* **StatePhysics:** 
-* **HitboxStates:** 
-* **AnimationEvents:** 
-* **StateProperties:** 
-* **ThrowPivot:** 
-* **StateTransitions:** 
-* **AnimationSettings:** 
+* **StateProperties:** sets the Actor's property flags
+* **StatePhysics:** defines physics behavior. You can control X or Y velocity, gravity, input influence and inertia
+* **HitboxStates:** changes hitboxes based on the DataContainer's hitbox list
+* **AnimationEvents:** calls various events like spawn objects, teleport or play sounds
+* **ThrowPivot:** controls the opponent offset in case of a throw state
+* **StateTransitions:** transitions to a new state based on set conditions
+* **AnimationSettings:** controls the animation being played. You can have multiple AnimationSettings to call different animations with different parameters at any moment of the state.
 
 ### FighterStance
+A *FighterStance* controls what moves can be called. It also contains some extra state settings.
+
+[FighterStance screenshot]
+
+To create a new FighterStance , you can either copy an existent FighterStance or create a new FighterStance Resource.
+
+
 
 ### MoveSettings
 
