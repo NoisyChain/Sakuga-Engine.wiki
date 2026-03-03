@@ -4,7 +4,7 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * [Components](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#components)
 * [DataContainer and FighterProfile](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#datacontainer-and-fighterprofile)
 * [States, Stances and Moves](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#states-stances-and-moves)
-* [Graphics and Animations]()
+* [Graphics and Animations](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#graphics-and-animations)
 * [Hitboxes](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#hitboxes)
 * [Timers](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#timers)
 * [Extra Variables](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character-%E2%80%90Sakuga-Engine-Wiki%E2%80%90/#extra-variables)
@@ -81,7 +81,7 @@ A *FighterState* is what defines the Actor's behavior directly. Your Fighter wil
 
 ### MoveSettings
 
-
+# Graphics and Animations
 # Hitboxes
 # Timers
 # Extra Variables
