@@ -9,6 +9,7 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * [Graphics and Animations](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#graphics-and-animations)
 * Color Palettes (coming soon)
 * Intros and Outros (coming soon)
+* [Selecting your character]()
 # Project setup
 After you successfully donloaded or copied the repository, it's time to open it as any other Godot project.
 
@@ -243,4 +244,4 @@ The FrameAnimator does all the animation playing process for you, you only need 
 
 **(! Note)** Your AnimationPlayer needs to have animations for it to properly work. This guide will not teach you how to make animations since this is not relevant to the subject. If your animation is imported normally to Godot and you model uses an AnimationPlayer it should work properly. This is valid for both 2D and 3D animation.
 
-
+# Selecting your character
