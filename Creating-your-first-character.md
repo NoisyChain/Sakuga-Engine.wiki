@@ -4,8 +4,8 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * [Components](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#components)
 * [DataContainer and FighterProfile](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#datacontainer-and-fighterprofile)
 * [States, Stances and Moves](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#states-stances-and-moves)
-* [Graphics and Animations](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#graphics-and-animations)
 * [Hitboxes](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#hitboxes)
+* [Graphics and Animations](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#graphics-and-animations)
 * [Extra Variables](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#extra-variables)
 * Color Palettes (coming soon)
 * Intros and Outros (coming soon)
@@ -176,6 +176,20 @@ At first glance a move can be a bit overwhelming, but all the parameters assure 
 
 **(!Note 2):** You can set UseOnGround and UseOnAir at the same time to make a move that can be executed on both conditions.
 
-# Graphics and Animations
 # Hitboxes
+*Hitboxes* are collision areas used to detect hits. They are axis-aligned bounding boxes, which means they can never rotate.
+
+[Hitboxes screenshot]
+
+Boxes in fighting games are categorized in 3 types: *Pushboxes* for character collisions, *Hurtboxes* to receive damage and *Hitboxes* to cause damage.
+
+Sakuga Engine has several types of specialized hitboxes, like *Throw boxes*, *Parry boxes* and *Deflect boxes*.
+
+Hitboxes, like everything else, are Resources you can create. You can create a HitboxSettings resource or copy an existing one.
+
+[Create a HitboxSettings resource screenshot]
+
+In the HitboxSettings resource you can set the Pushbox and individual hitboxes. A box is defined by its *center* and *size*. Hitboxes has several other parameters for hit interactions. It can be a lot to digest but they are all self-explanatory.
+
+# Graphics and Animations
 # Extra Variables
