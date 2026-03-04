@@ -24,7 +24,7 @@ To start your character, you have 2 options. You can:
 
 The template characters are located in the Fighters folder, but for this guide, we're gonna start with a blank character.
 
-**(! Note):** It's good for organization to create a separate folder for everything in your project, including fighters and their related assets.
+**(! Note)** It's good for organization to create a separate folder for everything in your project, including fighters and their related assets.
 
 # SakugaActors
 Every controlable node in Sakuga Engine inherits from the SakugaActor node. The current supported SakugaActors are:
