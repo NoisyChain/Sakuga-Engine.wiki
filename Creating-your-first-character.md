@@ -136,6 +136,7 @@ At first glance a move can be a bit overwhelming, but all the parameters assure 
 * **FrameLimit:** this move will only be valid if the current state frame is lower than this value. Leave it as -1 to ignore.
 * **SuperFlash:** this move will freeze the opponent at the start. Useful for super moves or other types of moves.
 * **Priority:** this will override the natural "last one is first, first one is last" move order priority. Moves with higher priority will block moves with lower priority in the iternal move buffer.
+
 **Move Conditions**
 * **SuperGaugeRequired:** this move will only be executed if you have the required amount of super gauge.
 * **BuildSuperGauge:** this move will add super gauge while it's running.
@@ -148,7 +149,25 @@ At first glance a move can be a bit overwhelming, but all the parameters assure 
 * **CanCancelTo:** here you can set specific move cancels with specific conditions to allow cancels. You can set whiff cancel moves (for rekkas and auto combos) or kara cancels here.
 * **ExtraVariablesRequirement:** if your character has any extra variables, you can use them as conditions here.
 * **ExtraVariablesChange:** you can set values for extra variables here in case you want to lock any moves that require them.
+
 **Move Flags**
+* **CanBeOverrided:** this move can be freely overrided for a buffered move.
+* **CanOverrideToSelf:** this move can be overrided to itself if the same move is buffered.
+* **PriorityBuffer:** if the current running move has a bigger priority, this move will not be buffered.
+* **IgnoreSamePriority:** this move will ignore any buffered moves with the same set priority.
+* **InterruptCornerPushback:** if you're being pushed away from the corner after a hit confirm, this move will stop the pushback at start.
+* **AcceptNullStates:** this move will treat every null state as valid.
+* **AcceptCombatStates:** this move will treat every combat state as valid.
+* **AcceptBlockingStates:** this move will treat every blocking state as valid.
+* **AcceptHitReactionStates:** this move will treat every hit reaction state as valid.
+* **IgnoreHitstop:** this move will will cut hitstop.
+* **IgnoreHitstun:** this move will will cut hitstun.
+* **UseOnGround:** this move is a ground move only.
+* **UseOnAir:** this move is an air move only.
+
+**(!Note 1):** Every movement state is considered valid and every locked state is considered invalid. You cannot change it.
+
+**(!Note 2):** You can set UseOnGround and UseOnAir at the same time to make a move that can be executed on both conditions.
 
 # Graphics and Animations
 # Hitboxes
