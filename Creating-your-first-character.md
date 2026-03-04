@@ -192,7 +192,7 @@ Hitboxes, like everything else, are Resources you can create. You can create a H
 
 [Create a HitboxSettings resource screenshot]
 
-In the HitboxSettings resource you can set the Pushbox and individual hitboxes. A box is defined by its *center* and *size*. Hitboxes has several other parameters for hit interactions. It can be a lot to digest but they are all self-explanatory.
+In the HitboxSettings resource you can set the Pushbox and individual HitboxElement resources. A box is defined by its *center* and *size*. Hitboxes has several other parameters for hit interactions. It can be a lot to digest but they are all self-explanatory.
 
 [HitboxElement screenshot]
 
