@@ -106,9 +106,20 @@ A *FighterStance* controls what moves can be called. It also contains some extra
 
 To create a new FighterStance , you can either copy an existent FighterStance or create a new FighterStance Resource.
 
+Stances are a fairly simple resource. It's purpose is to mostly be a container for moves. You can have as many stances you want with as many moves you want. The fighter will always treat the stance of index 0 as the main stance.
+* **IsDamagePersistent:** with this enabled, the stance will not reset to the main stance when getting hit.
+* **IsRoundPersistent:** with this enabled, the stance will not reset to the main stance after a round transition.
+* **Moves:** this is your move list. Here you add the required MoveSettings resources for your stance. You can have only 1 stance with all your moves or share your moves across multiple stances and call stances dynamically.
+* **HitReactions:** A lookup tabble for all the hitstun states your fighter can enter. This list is used for hit detections to access consistent hitstun states for all the fighters in your game, therefore the states being listed need to be equivalent for all your fighters.
 
+### About Block, Recovery and Throw Escape states
 
 ### MoveSettings
+MoveSettings are the Resources for moves. Moves control the states you call via inputs with several parameters and conditions.
+
+[MoveSettings screenshot]
+
+To create a new MoveSettings , you can either copy an existent MoveSettings or create a new MoveSettings Resource.
 
 # Graphics and Animations
 # Hitboxes
