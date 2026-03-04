@@ -16,11 +16,14 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 # Project setup
 After you successfully donloaded or copied the repository, it's time to open it as any other Godot project.
 
-[insert engine screnshot here]
+![Godot editor](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/0_shot_editor.png)
 
 To start your character, you have 2 options. You can:
 * Create everything from scratch
 * ...or clone one of the template characters and use it as a base for your character.
+
+![Dummy character](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/1_shot_dummy.png)
+![Kaede (the complete template character)](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/2_shot_kaede.png)
 
 The template characters are located in the Fighters folder, but for this guide, we're gonna start with a blank character.
 
@@ -31,13 +34,10 @@ Every controlable node in Sakuga Engine inherits from the SakugaActor node. The 
 * **SakugaFighter:** the character you control to fight
 * **SakugaSpawnable:** generic class for every actor your fighter can spawn, like projectiles and similar elements
 
-To create a SakugaFighter, first you need to create a new Scene.
+To create a SakugaFighter, first you need to create a new Scene. In this empty scene you create a new SakugaFighter node.
 
-[create a scene screenshot]
-
-In this empty scene you create a new SakugaFighter node
-
-[create a SakugaFighter node screenshot]
+![Create a SakugaFighter node](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/3_shot_sakugafighter_create.png)
+![The SakugaFighter node](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/4_shot_sakugafighter_node.png)
 
 Now we can start adding components to this empty Fighter.
 
@@ -60,17 +60,14 @@ To create the components you can simply search for them in the Create new node w
 # DataContainer and FighterProfile
 SakugaActors are not made of only nodes, everything that defines data is a Resource. The central Resource for your Actor is a **DataContainer**.
 
-[DataContainer screenshot]
+![DataContainer](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/5_shot_datacontainer.png)
+![FighterProfile](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/6_shot_fighterprofile.png)
 
 In the DataContainer you define everything your Actor can reference (like States, Stances and Hitboxes), and define parameters like health and super gauge.
 
 Another important Resource for your SakugaFighter is a **FighterProfile**. This is only important for Fighters since it defines surface-level infor about your character like name and visual assets for menus and HUD.
 
-[FighterProfile screenshot]
-
 To create a DataContainer and a FighterProfile for your Fighter, just create new resources.
-
-[Create a DataContainer and a FighterProfile screenshot]
 
 # States, Stances and Moves
 We can say these are the 3 most important resource types for a SakugaActor. If you were wondering why the components have little to no parameters at all, it's because all the meat of a SakugaActor is stored in these 3 resources.
@@ -78,7 +75,7 @@ We can say these are the 3 most important resource types for a SakugaActor. If y
 ### FighterState
 A *FighterState* is what defines the Actor's behavior directly. Your Fighter will have a lot of them, no matter how simple your game will be.
 
-[FighterState screenshot]
+![FighterState](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/7_shot_state.png)
 
 To create a new FighterState, you can either copy an existent FighterState or create a new FighterState Resource.
 
@@ -106,7 +103,7 @@ Events are the state commands for the Actor:
 ### FighterStance
 A *FighterStance* controls what moves can be called. It also contains some extra state settings.
 
-[FighterStance screenshot]
+![FighterStance](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/8_shot_stance.png)
 
 To create a new FighterStance , you can either copy an existent FighterStance or create a new FighterStance Resource.
 
@@ -127,7 +124,8 @@ Stances are a fairly simple resource. It's purpose is to mostly be a container f
 ### MoveSettings
 *MoveSettings* is the Resource for moves. Moves control the states you call via inputs with several parameters and conditions.
 
-[MoveSettings screenshot]
+![MoveSettings part 1](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/9_shot_move.png)
+![MoveSettings part 2](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/9_shot_move_2.png)
 
 To create a new MoveSettings , you can either copy an existent MoveSettings or create a new MoveSettings Resource.
 
@@ -183,7 +181,7 @@ At first glance a move can be a bit overwhelming, but all the parameters assure 
 # Extra Variables
 You can define additional variables for custom conditions and behaviors using **ExtraVariable** components.
 
-[ExtraVariable screenshot]
+![ExtraVariable](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/10_shot_extravariable.png)
 
 ExtraVariables are meant to be used for extra parameters for moves or extra meters for characters. An ExtraVariable contains:
 * **Value:** the variable's current value
@@ -207,7 +205,7 @@ Also, you can change the variable's behavior based on certain conditions using t
 # Hitboxes
 *Hitboxes* are collision areas used to detect hits. They are axis-aligned bounding boxes, which means they can never rotate.
 
-[Hitboxes screenshot]
+![Hitboxes demonstration](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/11_shot_hitbox_demo.png)
 
 Boxes in fighting games are categorized in 3 types: *Pushboxes* for character collisions, *Hurtboxes* to receive damage and *Hitboxes* to cause damage.
 
@@ -215,20 +213,18 @@ Sakuga Engine has several types of specialized hitboxes, like *Throw boxes*, *Pa
 
 Hitboxes, like everything else, are Resources you can create. You can create a HitboxSettings resource or copy an existing one.
 
-[Create a HitboxSettings resource screenshot]
+![HitboxSettings](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/12_shot_hitboxsettings.png)
 
 In the HitboxSettings resource you can set the Pushbox and individual HitboxElement resources. A box is defined by its *center* and *size*. Hitboxes has several other parameters for hit interactions. It can be a lot to digest but they are all self-explanatory.
-
-[HitboxElement screenshot]
 
 # Graphics and Animations
 Now that you have a functional character, it's time to render it. If you remember the first section of this guide, the FrameAnimator will come to your mind.
 
-[FrameAnimation screenshot]
+![FrameAnimator](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/13_shot_frameanimator.png)
 
 This is the component used to control animations you define on the state's AnimationSettings.
 
-[AnimationSettings screenshot]
+![AnimationSettings](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/14_shot_animationsettings.png)
 
 You need to configure the AnimationSettings resources in your state correct for it to work properly:
 * **AtFrame:** the starting frame the Animation will play
