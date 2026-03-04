@@ -10,6 +10,9 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * Color Palettes (coming soon)
 * Intros and Outros (coming soon)
 * [Selecting your Fighter](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character#selecting-your-fighter)
+
+**(! Note)** This guide assumes you already have some previous experience with Godot. This is not a Godot tutorial so don't expect to see basic engine features being explained here.
+
 # Project setup
 After you successfully donloaded or copied the repository, it's time to open it as any other Godot project.
 
