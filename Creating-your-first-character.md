@@ -115,11 +115,40 @@ Stances are a fairly simple resource. It's purpose is to mostly be a container f
 ### About Block, Recovery and Throw Escape states
 
 ### MoveSettings
-MoveSettings are the Resources for moves. Moves control the states you call via inputs with several parameters and conditions.
+*MoveSettings* is the Resource for moves. Moves control the states you call via inputs with several parameters and conditions.
 
 [MoveSettings screenshot]
 
 To create a new MoveSettings , you can either copy an existent MoveSettings or create a new MoveSettings Resource.
+
+Every action for your character that requires an input, from walking to your super moves, needs to have a MoveSettings resource.
+
+At first glance a move can be a bit overwhelming, but all the parameters assure total control of your character's functionality.
+**Move Parameters**
+* **MoveName:** for debug purposes.
+* **MoveState:** the state in the DataContainer's state list the move will call if successfully executed.
+* **SkipCheck:** if this toggle is on, the state machine will ignore this move unless it's being called by another move as a cancel transition.
+* **Inputs:** the input command for the move.
+* **SideChange:** for debug purposes.
+* **MoveEnd:** the condition to what the state will consider its end.
+* **MoveEndState:** the state to which the move will transition when it ends. Leave it as -1 for the move to not transition to any state.
+* **ChangeState:** this move will call a new stance if the value is a valid stance index.
+* **FrameLimit:** this move will only be valid if the current state frame is lower than this value. Leave it as -1 to ignore.
+* **SuperFlash:** this move will freeze the opponent at the start. Useful for super moves or other types of moves.
+* **Priority:** this will override the natural "last one is first, first one is last" move order priority. Moves with higher priority will block moves with lower priority in the iternal move buffer.
+**Move Conditions**
+* **SuperGaugeRequired:** this move will only be executed if you have the required amount of super gauge.
+* **BuildSuperGauge:** this move will add super gauge while it's running.
+* **HealthThreshold:** this move will only be called if the fighter has a certain amount of health.
+* **SpendHealth:** this move will cost your health. It can still be called if your health is too low, but it will not spend any more health.
+* **DistanceArea:** this move will only be called at the specified distance. Useful for proximity moves.
+* **MinimumHeight:** this move will only be called if the fighter is at this Y position minimum. Only for air moves.
+* **IsSequenceFromStates:** you can list specific states which this move will be allowed to transition from. Every other state will lock this move.
+* **IgnoreStates:** you can list specific states which this move will ignore. Every other state will be valid for this move.
+* **CanCancelTo:** here you can set specific move cancels with specific conditions to allow cancels. You can set whiff cancel moves (for rekkas and auto combos) or kara cancels here.
+* **ExtraVariablesRequirement:** if your character has any extra variables, you can use them as conditions here.
+* **ExtraVariablesChange:** you can set values for extra variables here in case you want to lock any moves that require them.
+**Move Flags**
 
 # Graphics and Animations
 # Hitboxes
