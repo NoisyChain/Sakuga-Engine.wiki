@@ -4,9 +4,9 @@ if you want to create your first game with Sakuga Engine and don't know what to 
 * [Components](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#components)
 * [DataContainer and FighterProfile](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#datacontainer-and-fighterprofile)
 * [States, Stances and Moves](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#states-stances-and-moves)
+* [Extra Variables](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#extra-variables)
 * [Hitboxes](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#hitboxes)
 * [Graphics and Animations](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#graphics-and-animations)
-* [Extra Variables](https://github.com/NoisyChain/Sakuga-Engine/wiki/Creating-your-first-character/#extra-variables)
 * Color Palettes (coming soon)
 * Intros and Outros (coming soon)
 # Project setup
@@ -176,6 +176,9 @@ At first glance a move can be a bit overwhelming, but all the parameters assure 
 
 **(!Note 2):** You can set UseOnGround and UseOnAir at the same time to make a move that can be executed on both conditions.
 
+# Extra Variables
+
+
 # Hitboxes
 *Hitboxes* are collision areas used to detect hits. They are axis-aligned bounding boxes, which means they can never rotate.
 
@@ -194,4 +197,3 @@ In the HitboxSettings resource you can set the Pushbox and individual hitboxes. 
 [HitboxElement screenshot]
 
 # Graphics and Animations
-# Extra Variables
