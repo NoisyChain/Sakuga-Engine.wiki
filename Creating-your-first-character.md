@@ -112,7 +112,7 @@ Stances are a fairly simple resource. It's purpose is to mostly be a container f
 * **Moves:** this is your move list. Here you add the required MoveSettings resources for your stance. You can have only 1 stance with all your moves or share your moves across multiple stances and call stances dynamically.
 * **HitReactions:** A lookup tabble for all the hitstun states your fighter can enter. This list is used for hit detections to access consistent hitstun states for all the fighters in your game, therefore the states being listed need to be equivalent for all your fighters.
 
-### About Block, Recovery and Throw Escape states
+**About Block, Recovery and Throw Escape states**
 
 ### MoveSettings
 *MoveSettings* is the Resource for moves. Moves control the states you call via inputs with several parameters and conditions.
@@ -124,6 +124,7 @@ To create a new MoveSettings , you can either copy an existent MoveSettings or c
 Every action for your character that requires an input, from walking to your super moves, needs to have a MoveSettings resource.
 
 At first glance a move can be a bit overwhelming, but all the parameters assure total control of your character's functionality.
+
 **Move Parameters**
 * **MoveName:** for debug purposes.
 * **MoveState:** the state in the DataContainer's state list the move will call if successfully executed.
