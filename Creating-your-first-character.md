@@ -218,3 +218,29 @@ In the HitboxSettings resource you can set the Pushbox and individual HitboxElem
 [HitboxElement screenshot]
 
 # Graphics and Animations
+Now that you have a functional character, it's time to render it. If you remember the first section of this guide, the FrameAnimator will come to your mind.
+
+[FrameAnimation screenshot]
+
+This is the component used to control animations you define on the state's AnimationSettings.
+
+[AnimationSettings screenshot]
+
+You need to configure the AnimationSettings resources in your state correct for it to work properly:
+* **AtFrame:** the starting frame the Animation will play
+* **SourceAnimation:** the animation name in the AnimationPlayer
+* **Speed:** the speed the animation will play
+* **Inverse:** if this option is on, the animation will play backwards
+* **FrameStepping:** the animation will run in a stepped frequency defined here. 0 = no frame stepping
+* **LimitRange:** if this option is on, the animation will only play through the defined range
+* **AnimationRange:** the range in which the animation will play if LimitRange is on
+* **Offset:** the OffsetNode in FrameAnimation will be moved in local position using this value
+
+The FrameAnimator does all the animation playing process for you, you only need to define some parameters: 
+* **Players:** a list of all relevant AnimationPlayers in your fighter.
+* **Prefix:** if you have a lot of animations for different AnimationPlayers with distinct prefixes for any reason, you can reference them here instead of AnimationSettings
+* **OffsetNode:** if you use the Offset option in your AnimationSettings, this node will be affected
+
+**(! Note 1)** Your AnimationPlayer needs to have animations for it to properly work. This guide will not teach you how to make animations since this is not relevant to the subject. If your animation is imported normally to Godot and you model uses an AnimationPlayer it should work properly. This is valid for both 2D and 3D animation.
+
+
