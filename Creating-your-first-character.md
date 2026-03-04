@@ -114,6 +114,12 @@ Stances are a fairly simple resource. It's purpose is to mostly be a container f
 
 **About Block, Recovery and Throw Escape states**
 
+**Block states** are called automatically if your Fighter is pressing backwards (Right/Left depending on the Fighter's current side) and htey detect contact with a **hitbox** or a **priximity block box**. You define the starting block state and the next states will be defined in sequence, being *enter blocking* > *blocking* > *block stun* > *exit blocking*. The states need to be in this exact order in the state list from the DataContainer.
+
+**Recovery states** can be called if you are in a hit reaction state, but your hitstun is depleted. there are Ground Recovery states, Air Recovery states and an OTG Recovery state.
+
+**Throw Escape states** are the ones you call to escape a throw move. You define the action and the reaction (in case the fighter in question is the opponent).
+
 ### MoveSettings
 *MoveSettings* is the Resource for moves. Moves control the states you call via inputs with several parameters and conditions.
 
