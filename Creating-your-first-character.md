@@ -177,7 +177,28 @@ At first glance a move can be a bit overwhelming, but all the parameters assure 
 **(!Note 2):** You can set UseOnGround and UseOnAir at the same time to make a move that can be executed on both conditions.
 
 # Extra Variables
+You can define additional variables for custom conditions and behaviors using **ExtraVariable** components.
 
+[ExtraVariable screenshot]
+
+ExtraVariables are meant to be used for extra parameters for moves or extra meters for characters. An ExtraVariable contains:
+* **Value:** the variable's current value
+* **Factor:** the character's current factor to increase/decrease with time
+* **Mode:** defines if the value will increase or decrease with time or neither
+
+You can define how the variable will behave with the following options:
+* **MaxValue:** the maximum value the variable can reach. The minimum value is always 0.
+* **StartingValue:** the value in which the variable will initialize.
+* **StartingFactor:** if the variable's mode is set to INCREASE or DECREASE, factor will be added/subtracted from the vatiable's value.
+* **StartingMode:** the initial mode for the variable. It can be IDLE (nothing will happen), INCREASE (the value will increase based on its factor) or DECREASE (the value will decrease based on its factor).
+
+Also, you can change the variable's behavior based on certain conditions using the ExtraVariableBehavior resource:
+* **SetValue:** defines if Value will be changed or not
+* **Factor:** changes the variable's Factor
+* **Value:** changes the variable's Value if allowed by SetValue
+* **IsRandom:** picks a random value
+* **Range:** if IsRandom is activated, the value will be defined by a number between Value and this
+* **Mode:** changes the variable's Mode
 
 # Hitboxes
 *Hitboxes* are collision areas used to detect hits. They are axis-aligned bounding boxes, which means they can never rotate.
