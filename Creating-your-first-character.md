@@ -241,6 +241,6 @@ The FrameAnimator does all the animation playing process for you, you only need 
 * **Prefix:** if you have a lot of animations for different AnimationPlayers with distinct prefixes for any reason, you can reference them here instead of AnimationSettings
 * **OffsetNode:** if you use the Offset option in your AnimationSettings, this node will be affected
 
-**(! Note 1)** Your AnimationPlayer needs to have animations for it to properly work. This guide will not teach you how to make animations since this is not relevant to the subject. If your animation is imported normally to Godot and you model uses an AnimationPlayer it should work properly. This is valid for both 2D and 3D animation.
+**(! Note)** Your AnimationPlayer needs to have animations for it to properly work. This guide will not teach you how to make animations since this is not relevant to the subject. If your animation is imported normally to Godot and you model uses an AnimationPlayer it should work properly. This is valid for both 2D and 3D animation.
 
 
