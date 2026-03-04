@@ -254,3 +254,8 @@ Each Roster element is a FighterElement resource, containing your SakugaFighter 
 If you add your Fighter properly to the Roster, they should be visible and selectable in your game for everyone.
 
 [Character Select Screen screenshot]
+
+***
+Now you know the basics to create a functional character for SakugaEngine! If you need more information about other aspects of the engine you can consult the Suplementary Material section. If you're feeling more ambitious and you need to modify the source code for a quirky system mechanic or to add new features, go to the Modifying Sakuga Engine's code section.
+
+Now hit the streets! Good luck and keep creating!
