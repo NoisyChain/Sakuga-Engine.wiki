@@ -246,13 +246,13 @@ The FrameAnimator does all the animation playing process for you, you only need 
 # Selecting your Fighter
 Now that you have a Fighter, you probably want to see them in action. You need to include your character in the Roster resource. The Roster is a list of all selectable characters in your project.
 
-[Roster screenshot]
+![Roster resource](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/15_shot_roster.png)
 
 Each Roster element is a FighterElement resource, containing your SakugaFighter instance and its FighterProfile, so your character can be properly visible in the Character Select Screen.
 
 If you add your Fighter properly to the Roster, they should be visible and selectable in your game for everyone.
 
-[Character Select Screen screenshot]
+![Character Select Screen](https://github.com/NoisyChain/Sakuga-Engine/blob/main/RepoAssets/Wiki/Images/17_shot_css.png)
 
 ***
 Now you know the basics to create a functional character for SakugaEngine! If you need more information about other aspects of the engine you can consult the Suplementary Material section. If you're feeling more ambitious and you need to modify the source code for a quirky system mechanic or to add new features, go to the Modifying Sakuga Engine's code section.
