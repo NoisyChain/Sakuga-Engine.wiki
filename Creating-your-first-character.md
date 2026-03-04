@@ -245,4 +245,12 @@ The FrameAnimator does all the animation playing process for you, you only need 
 **(! Note)** Your AnimationPlayer needs to have animations for it to properly work. This guide will not teach you how to make animations since this is not relevant to the subject. If your animation is imported normally to Godot and you model uses an AnimationPlayer it should work properly. This is valid for both 2D and 3D animation.
 
 # Selecting your Fighter
-Now that you have a Fighter, you probably want to see them in action.
+Now that you have a Fighter, you probably want to see them in action. You need to include your character in the Roster resource. The Roster is a list of all selectable characters in your project.
+
+[Roster screenshot]
+
+Each Roster element is a FighterElement resource, containing your SakugaFighter instance and its FighterProfile, so your character can be properly visible in the Character Select Screen.
+
+If you add your Fighter properly to the Roster, they should be visible and selectable in your game for everyone.
+
+[Character Select Screen screenshot]
